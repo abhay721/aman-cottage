@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html , body{
+font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.navbar img {
+   width: 290px;
+   height: 40px;
+}
+
+
+
+/* Responsive navbar image */
+@media (max-width: 768px) {
+  .navbar img {
+    width: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar img {
+    width: 100px;
+  }
+  
+}
+
+
+
+.green{
+  background-color: green;
+  color: white;   
+}
+
+
+.yellow{
+  background-color: rgb(225, 229, 11);
+  color: rgb(0, 0, 0);   
+}
+ 
+.hero-con{
+  overflow: hidden;
+}
+
+.hero {
+  object-fit: cover;
+}
+
+.title{
+  font-weight: bold;
+  margin-bottom: 3%;
+}
+
+.card{
+  border: none;
+}
+
+.card:hover{
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.card-services {
+  background-color: #26303f;
+  color: #fff;
+  cursor: pointer;
+}
+.card-services:hover{
+     background-color: goldenrod;
+     color: black;
+}
+
+.card-title{
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.portfolio-card{
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.portfolio-img{
+  object-fit: cover;
+  height: 450px;
+
+}
+
+.portfolio-description {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgb(0, 0, 0,0.8);
+  color: #fff;
+  padding: 3%;
+  text-align: center;
+}
+
+header a{
+  text-decoration: none;
+  color: black;
+}
